@@ -117,7 +117,7 @@ a:focus-visible {
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
   gap: 1.25rem;
   max-width: 70rem;
-  margin: 0 auto;
+  margin-right: 30px;
   padding: 1.25rem;
 }
 
