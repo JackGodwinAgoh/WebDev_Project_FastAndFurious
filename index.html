@@ -1,50 +1,59 @@
     <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-           <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>HomePage</title>
-        <link rel="stylesheet" type="text/css" href="styles.css">
-    </head>
-    <body>
-    <header>
-        <nav class="navbar">
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Wheels on Fire</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
-            <!-- Title -->
-            <h1 class="nav-title">Wheels on fire</h1>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-            <!-- Navigation Menu -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main">
+            <a class="nav-title" href="index.html">Wheels on Fire</a>
+
             <ul class="nav-menu">
-                <li class="nav-item"><a href="index.html" class="nav-link" rel="noopener noreferrer">Home</a></li>
-                <li class="nav-item"><a href="Aboutme.html" class="nav-link"  rel="noopener noreferrer">About me</a></li>
+                <li><a href="index.html" class="nav-link" aria-current="page">Home</a></li>
+                <li><a href="Aboutme.html" class="nav-link">About me</a></li>
             </ul>
-
         </nav>
     </header>
-        <h1> Welcome to wheels on fire </h1> </h1>
 
+    <main id="main">
 
-         <div class="imageLine1">
-            <div class="imgCard">
-                <img class="grn" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPk2LHUTsEQ56_RXrWWDUqedxHyZ6atW6Lb9vCR_-09A&s=10" alt="model1">
-                <figcaption class="imgcaption">Caption one</figcaption>
-            </div>
+        <section class="intro">
+            <h1>Welcome to Wheels on Fire</h1>
+        </section>
 
-            <div class="imgCard">
-                <img class="grn" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPk2LHUTsEQ56_RXrWWDUqedxHyZ6atW6Lb9vCR_-09A&s=10" alt="grn">
-                <figcaption class="imgcaption">Caption two</figcaption>
-            </div>
+        <section class="gallery" aria-label="Car gallery">
 
-            <div class="imgCard">
-                <img class="grn" src="photo3.jpg" alt="...">
-                <figcaption class="imgcaption">Caption three</figcaption>
-            </div>
+            <figure class="imgCard">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPk2LHUTsEQ56_RXrWWDUqedxHyZ6atW6Lb9vCR_-09A&s=10"
+                     alt="Describe what is in this photo, e.g. a red sports car seen from the front">
+                <figcaption>Caption one</figcaption>
+            </figure>
 
-            <div class="imgCard">
-                <img class="grn" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPk2LHUTsEQ56_RXrWWDUqedxHyZ6atW6Lb9vCR_-09A&s=10" alt="grn">
-                <figcaption class="imgcaption">Caption two</figcaption>
-            </div>
-        </div>
-    </body>
-    </html>
-    
+            <figure class="imgCard">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPk2LHUTsEQ56_RXrWWDUqedxHyZ6atW6Lb9vCR_-09A&s=10"
+                     alt="Describe what is in this photo">
+                <figcaption>Caption two</figcaption>
+            </figure>
+
+            <figure class="imgCard">
+                <img src="photo3.jpg" alt="Describe what is in this photo">
+                <figcaption>Caption three</figcaption>
+            </figure>
+
+            <figure class="imgCard">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPk2LHUTsEQ56_RXrWWDUqedxHyZ6atW6Lb9vCR_-09A&s=10"
+                     alt="Describe what is in this photo">
+                <figcaption>Caption four</figcaption>
+            </figure>
+
+        </section>
+    </main>
+
+</body>
+</html>
