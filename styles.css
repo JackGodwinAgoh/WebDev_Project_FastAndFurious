@@ -178,25 +178,45 @@ a:focus-visible {
 }
 
 .contact-form {
-  background-color: rgba(177, 216, 220, 0.6);
-  background-blend-mode: overlay;
   max-width: 500px;
-  margin: 40px auto;
+  margin: 100px auto;
   padding: 20px;
-  border: 1px solid #837979;
-  width: 90%;
-  text-align: center;
-  border-radius: 15px;
-  box-sizing: border-box;
-  margin-top: 100px;
+  background: rgba(20, 20, 20, 0.78);
+  border: 2px solid #d2a425;
+  border-radius: 12px;
 }
 
-.contact-page {
-  background-image: url('https://i.redd.it/dr7y4i0sjin81.png');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-  margin: 0;
-  padding: 0;
+.contact-form h2 {
+  text-align: center;
+  color: #ff5a4a;
+}
+
+.contact-form label {
+  display: block;
+  color: #d2a425;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0 15px;
+  color: #ffffff;
+  background: #1c1b1a;
+  border: 1px solid #555555;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.contact-form input[type="submit"] {
+  color: #111111;
+  background: #d2a425;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.contact-form input[type="submit"]:hover {
+  background: #f0c23b;
 }
