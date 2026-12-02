@@ -23,12 +23,23 @@
             </nav>
     </header>
 
+    <script>
+        function valideateForm(){
+
+            let x = document.forms["myForm"]["fname"].value;
+            let email = document.forms["myForm"]["email"].value;
+             let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        }
+    
+    </script>
+
 
 
 
     <div class="contact-form">
             <h2>Contact Us</h2>
-            <form action="" method="post">
+            <form name="myForm" action="/submit" onsubmit="return validateForm"() method="post">
                 <div class="form-group">
                     <label for="name">First Name:</label>
                     <input type="text" id="name" name="name" required>
