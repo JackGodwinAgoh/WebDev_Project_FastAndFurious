@@ -114,7 +114,6 @@ a:focus-visible {
 
 .gallery {
   display: grid;
-
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
   gap: 1.25rem;
   max-width: 70rem;
@@ -165,6 +164,7 @@ a:focus-visible {
   }
 }
 
+
 .background {
   background-color: #e5d0cd;
   background-image: url("RaceTrack.jpg");
@@ -175,4 +175,28 @@ a:focus-visible {
 
 .content-container1 {
   margin-left: 30px;
+}
+
+.contact-form {
+  background-color: rgba(177, 216, 220, 0.6);
+  background-blend-mode: overlay;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #837979;
+  width: 90%;
+  text-align: center;
+  border-radius: 15px;
+  box-sizing: border-box;
+  margin-top: 100px;
+}
+
+.contact-page {
+  background-image: url('https://i.redd.it/dr7y4i0sjin81.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
 }
