@@ -25,10 +25,21 @@
 
     <script>
         function valideateForm(){
+            
 
             let x = document.forms["myForm"]["fname"].value;
             let email = document.forms["myForm"]["email"].value;
-             let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (x == "") {
+            alert("Name must be filled out");
+            return false;
+            }
+
+            if (!emailPattern.test(email)) {
+            alert("Please enter a valid email address");
+            return false;
+            }
 
         }
     
